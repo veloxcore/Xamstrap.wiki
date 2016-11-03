@@ -14,3 +14,5 @@ A Xamarin Forms responsive toolkit. It is currently in pre-release as we are tes
 * Forms (basic, horizontal, and inline)
 * Button groups (basic and justified)
 * Input groups
+
+Next: [Quick Start](https://github.com/veloxcore/Xamstrap/wiki/Quick-Start)
