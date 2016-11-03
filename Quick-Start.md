@@ -7,8 +7,12 @@
 
 ## Configure Xamstrap
 ### iOS:
-Add the following line inside `FinishedLaunching` method into `AppDelegate.cs`.
+To init Xamstrap on iOS, add the following line to your `AppDelegate.cs` inside `FinishedLaunching` method.
 
   `ResponsiveLabelRenderer obj;`
 
 ## How to use Xamstrap?
+In-order to use Xamstrap into your project add the following namespace.
+
+    xmlns:Control="clr-namespace:Xamstrap;assembly=Xamstrap"
+    xmlns:Attached="clr-namespace:Xamstrap.AttachedProperties;assembly=Xamstrap"
