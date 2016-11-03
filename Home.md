@@ -4,15 +4,13 @@ A Xamarin Forms responsive toolkit. It is currently in pre-release as we are tes
 
 ### Below are features already in the toolkit.
 
-* Grid based responsive layout
+* Grid System(A grid based responsive layout)
 * Responsive Master detail (very interesting)
 * Responsive Tab
 * Styles (primary, success, danger etc)` 
-* Button style
-* Label style
+* Button Style
+* Label Style
 * Screen size based Visible-hidden processing
 * Forms (basic, horizontal, and inline)
 * Button groups (basic and justified)
 * Input groups
-
-   ` <ContentPage></ContentPage>`
