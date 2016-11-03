@@ -3,6 +3,10 @@ Xamstrap includes a responsive, fluid grid system that appropriately scales up t
 ## Extra Small and Medium Screens
 Don't want your columns to simply stack in extra small and small screens? Use the extra small and medium device grid classes by adding `col-xs-*` `col-md-*` to your columns. See the example below for a better idea of how it all works.
 
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/1%20XSandMD(V).png" width="300">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/2%20XSandMD(H).png" width="600">   
+> 1st image for xs(extra small) and 2nd image for md(medium) screen size
+    <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-12 col-md-8" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-12  col-md-8"></Label>
@@ -13,6 +17,7 @@ Don't want your columns to simply stack in extra small and small screens? Use th
         </Grid>
     </Control:Div>
 
+    <!--Row 2-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-6 col-md-4" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-6  col-md-4"></Label>
@@ -27,6 +32,7 @@ Don't want your columns to simply stack in extra small and small screens? Use th
         </Grid>
     </Control:Div>
 
+    <!--Row 3-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-6" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-6"></Label>
@@ -40,6 +46,12 @@ Don't want your columns to simply stack in extra small and small screens? Use th
 ## Extra Small, Small and Medium Screens
 Build on the previous example by creating even more dynamic and powerful layouts with tablet `.col-sm-* `classes.
 
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/3%20XS%2CSMandMD(V).png" width="300">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/4%20XS%2CSMandMD(H).png" width="600">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/5%20XS%2CSMandMD(H).png" width="905">
+> 1st image for xs(extra samll), 2nd image for sm(small) screen size and 3rd image for md(medium) screen size
+
+     <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-12 col-sm-6 col-md-8" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-12  col-sm-6  col-md-8"></Label>
@@ -50,6 +62,7 @@ Build on the previous example by creating even more dynamic and powerful layouts
         </Grid>
     </Control:Div>
 
+     <!--Row 2-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-6 col-sm-4" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-6  col-sm-4"></Label>
@@ -67,6 +80,9 @@ Build on the previous example by creating even more dynamic and powerful layouts
 ## Column Wrapping
 If more than 12 columns are placed within a single row, each group of extra columns will, as one unit, wrap onto a new line.
 
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/6.png" width="300">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/7.png" width="600">
+> 1st image for xs(extra samll), 2nd image for md(medium) screen size
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-9" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-9"></Label>
@@ -80,6 +96,11 @@ If more than 12 columns are placed within a single row, each group of extra colu
 ## Offsetting Columns
 Move columns to the right using `col-md-offset-*` classes. These classes increase the left margin of a column by * columns. For example, `col-md-offset-4` moves `col-md-4` over four columns.
 
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/8.png" width="300">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/9.png" width="600">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/10.png" width="905">
+> 1st image for xs(extra samll), 2nd image for sm(small) screen size and 3rd image for md(medium) screen size
+    <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-4 col-sm-6" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-4 col-sm-6"></Label>
@@ -90,6 +111,7 @@ Move columns to the right using `col-md-offset-*` classes. These classes increas
         </Grid>
     </Control:Div>
 
+    <!--Row 2-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-sm-4 col-md-6" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-sm-4 col-md-6"></Label>
@@ -104,6 +126,11 @@ Move columns to the right using `col-md-offset-*` classes. These classes increas
 ## Offset Overriding
 You can also override offsets from lower grid tiers with `col-*-offset-0` classes.
       
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/11.png" width="300">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/12.png" width="600">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/13.png" width="905">
+> 1st image for xs(extra samll), 2nd image for sm(small) screen size and 3rd image for md(medium) screen size
+    <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-3 col-sm-6" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-3 col-sm-6"></Label>
@@ -114,6 +141,7 @@ You can also override offsets from lower grid tiers with `col-*-offset-0` classe
         </Grid>
     </Control:Div>
 
+    <!--Row 2-->
     <Control:Div Attached:ResponsiveProperty.Class="row" Margin="0,0,0,10">
         <Grid Attached:ResponsiveProperty.Class="col-sm-3 col-md-6" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-sm-3 col-md-6"></Label>
