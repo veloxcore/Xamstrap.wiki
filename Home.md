@@ -16,3 +16,8 @@ A Xamarin Forms responsive toolkit. It is currently in pre-release as we are tes
 * Input groups
 
 Next: [Quick Start](https://github.com/veloxcore/Xamstrap/wiki/Quick-Start)
+<p align="center">
+  <a href="#">Link 1</a> |
+  <a href="#">Link 2</a> |
+  <a href="#">Link 3</a>  
+</p>
