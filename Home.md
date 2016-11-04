@@ -4,7 +4,7 @@
 [![license](https://img.shields.io/hexpm/l/plug.svg)](https://github.com/veloxcore/Xamstrap/blob/master/LICENSE)
 [![Maintenance](https://img.shields.io/maintenance/yes/2016.svg)](http://www.veloxcore.com)
 
-Xamarin Forms responsive toolkit is Responsive layout controls for Xamarin forms. That means same screen can work seamless on mobile, tablet, desktop or large screen. This toolkit is similar to Bootstrap. So if you are familiar with Bootstrap you feel right at home with this toolkit.
+Xamarin Forms responsive toolkit is Responsive layout controls for Xamarin forms. That means same screen can work seamless on mobile, tablet, desktop or large screen. This toolkit is similar to [Bootstrap](http://getbootstrap.com/). So if you are familiar with [Bootstrap](http://getbootstrap.com/) you feel right at home with this toolkit.
 
 ### Below are features available in the toolkit.
 
