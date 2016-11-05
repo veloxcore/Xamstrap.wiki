@@ -1,11 +1,28 @@
 Xamstrap includes a responsive, fluid grid system that appropriately scales up to 12 columns as the device size increases. It includes predefined classes for easy layout options.
+## Break Points
+Xamstrap break points are decided based on screen size. All the break points for different screen size are listed below.
+
+|Break Point                 |Screen Size     |
+|:--------------------------:|:--------------:|
+|width <= 544                |xs (Extra Small)|
+|width > 544 && width <= 768 |sm (Small)      |
+|width > 768 && width <= 992 |md (Medium)     |
+|width > 992 && width <= 1200|lg (Large)      |
+|(width > 1200               |xl (Extra Large)|
 
 ## Extra Small and Medium Screens
 Don't want your columns to simply stack in extra small and small screens? Use the extra small and medium device grid classes by adding `col-xs-*` `col-md-*` to your columns. See the example below for a better idea of how it all works.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/1%20XSandMD(V).png" width="300">
+> Fig(1) xs (extra small) 
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/2%20XSandMD(H).png" width="600">   
-> 1st image for xs(extra small) and 2nd image for md(medium) screen size
+> Fig(2) md (medium)
+
+
+As show in Fig(1) and Fig(2) for xs(extra small) and md(medium) screen size content will wrap according the screen size and move to next line.
+### Sample Code
+
     <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-12 col-md-8" HeightRequest="50" BackgroundColor="#EEEEEE">
