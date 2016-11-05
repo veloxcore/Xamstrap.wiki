@@ -71,3 +71,11 @@ As mentioned above include the namespace first then use the `Control` namespace 
             ....    
         </Control:Tab.TabItems>        
     </Control:Tab>
+
+**How to apply class**
+
+Same as HTML class Xamstrap provide class property under Attached namespace. It will be applied on different elements as show in the below sample code. In the sample below we want to apply primary color to the text.
+
+    <Label Text="text-primary - Used to create text with primary color." Attached:ResponsiveProperty.Class="text-primary"/>
+
+**Output**
