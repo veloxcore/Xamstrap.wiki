@@ -1,11 +1,11 @@
-Xamstrap includes wide range of form classes that can help you to arrange label, entry and button in order to create forms
-> In below examples first image represent Portrait view and second image is for Landscape view.
+Xamstrap includes different classes like `form-basic`, `form-horizontal`, `form-inline` and `input-group` that can help you to arrange label, entry and button in order to create forms.
  
 ## Form Basic
-Using form-basic class a simple basic form will be create, where elements are stacked.
+Using form-basic class a simple basic form will be create, where elements are stacked and form all the screen size it will maintain same behavior. Below sample will illustrate how to use `form-basic` class.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Form%20Basic%20Portrait.png" width="300">
-<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Form%20Basic%20Landscape.png" width="600">
+
+**Sample Code**
 
       <Control:Div Attached:ResponsiveProperty.Class="form-basic" >       
         <Label Text="Email Address"  FontSize="17"></Label>
@@ -21,7 +21,12 @@ Using form-basic class a simple basic form will be create, where elements are st
 Using form-inline class an inline form will be created, where elements are stacked for extra small(xs), small(sm) screen size. For medium(md), large(lg) and extra large(xl) screen size elements are placed side-by-side until the screen edge and the remaining wrap to new line.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Form%20Inline%20Portrait%20.png" width="300">
+> Fig(1) Output in case of xs and sm screen size.
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Form%20Inline%20LandScape.png" width="600">
+> Fig(2) Output in case of screen size greater then and equal to medium.
+
+**Sample Code**
 
       <Control:Div Attached:ResponsiveProperty.Class="form-inline">
         <Label Text="First Name" Margin="0,20,0,0"  FontSize="17"></Label>
@@ -40,10 +45,14 @@ Using form-inline class an inline form will be created, where elements are stack
       </Control:Div>
 
 ## Form Horizontal
-Use Xamstrap's predefined grid classes to align labels and entries in a horizontal layout by adding form-horizontal.
+Use Xamstrap's predefined class `form-horizontal` to align labels and entries in a horizontal layout.For exrta samll(xs)  screen size elements will be stacked and for all other label and entry will be placed side-by-side.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Form%20Horizontal%20Portarait.png" width="300">
+> Fig(1) xs(extra Small)
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Form%20Horizontal%20Landscape.png" width="600">
+> Fig(2) sm(small)
+
 
       <Control:Div Attached:ResponsiveProperty.Class="form-horizontal">
         <Label Text="Name" Attached:ResponsiveProperty.Class="col-sm-3"  FontSize="17"></Label>
@@ -60,10 +69,15 @@ Use Xamstrap's predefined grid classes to align labels and entries in a horizont
       </Control:Div>
 
 ## Input Group
-Use Xamstrap's predefined grid classes to align labels, entries and buttons in a horizontal layout by adding input-group.
+`input-group` class will divide total screen size equally between the elements and all are placed side by side.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Input%20Group%20Portrait.png" width="300">
+> Fig(1) xs(extra small)
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Forms/Input%20Group%20Landscape.png" width="600">
+> Fig(2) sm(small)
+
+**Sample Code**
 
       <Control:Div Attached:ResponsiveProperty.Class="input-group" Margin="0,0,0,10">
         <Label Text="@" FontSize="Large"></Label>
