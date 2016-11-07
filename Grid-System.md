@@ -8,7 +8,7 @@ Xamstrap break points are decided based on screen size. All the break points for
 |width > 544 && width <= 768 |sm (Small)      |
 |width > 768 && width <= 992 |md (Medium)     |
 |width > 992 && width <= 1200|lg (Large)      |
-|(width > 1200               |xl (Extra Large)|
+|width > 1200               |xl (Extra Large)|
 
 ## Extra Small and Medium Screens
 Don't want your columns to simply stack in extra small and small screens? Use the extra small and medium device grid classes by adding `col-xs-*` `col-md-*` to your columns. See the example below for a better idea of how it all works.
