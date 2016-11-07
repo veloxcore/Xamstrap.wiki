@@ -64,9 +64,15 @@ As show in Fig(1) and Fig(2) for xs(extra small) and md(medium) screen size cont
 Build on the previous example by creating even more dynamic and powerful layouts with tablet `.col-sm-* `classes.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/3%20XS%2CSMandMD(V).png" width="300">
+> Fig(1) xs (extra small) 
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/4%20XS%2CSMandMD(H).png" width="600">
+> Fig(2) sm (small) 
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/5%20XS%2CSMandMD(H).png" width="905">
-> 1st image for xs(extra samll), 2nd image for sm(small) screen size and 3rd image for md(medium) screen size
+> Fig(3) md (medium) 
+
+**Sample Code**
 
      <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
@@ -98,8 +104,15 @@ Build on the previous example by creating even more dynamic and powerful layouts
 If more than 12 columns are placed within a single row, each group of extra columns will, as one unit, wrap onto a new line.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/6.png" width="300">
+> Fig(1) xs(extra samll)
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/7.png" width="600">
-> 1st image for xs(extra samll), 2nd image for md(medium) screen size
+> Fig(2) md(medium)
+
+As shown in Fig(1) and Fig(2) here, we have used class `col-xs-9` and `col-xs-4`.The sum of this two will be 13 which is greater then 12. So for every screen size the second column will wrap to new line.
+ 
+**Sample Code**
+
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-9" HeightRequest="50" BackgroundColor="#EEEEEE">
           <Label  HorizontalOptions="Center" VerticalOptions="Center" Text="col-xs-9"></Label>
@@ -114,9 +127,16 @@ If more than 12 columns are placed within a single row, each group of extra colu
 Move columns to the right using `col-md-offset-*` classes. These classes increase the left margin of a column by * columns. For example, `col-md-offset-4` moves `col-md-4` over four columns.
 
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/8.png" width="300">
+> Fig(1) xs(extra samll)
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/9.png" width="600">
+> Fig(2) sm(small)
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/10.png" width="905">
-> 1st image for xs(extra samll), 2nd image for sm(small) screen size and 3rd image for md(medium) screen size
+> Fig(3) md(medium) 
+
+**Sample Code**
+
     <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-4 col-sm-6" HeightRequest="50" BackgroundColor="#EEEEEE">
@@ -144,9 +164,16 @@ Move columns to the right using `col-md-offset-*` classes. These classes increas
 You can also override offsets from lower grid tiers with `col-*-offset-0` classes.
       
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/11.png" width="300">
+> Fig(1) xs(extra samll) 
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/12.png" width="600">
+> Fig(2) sm(small)
+
 <img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Grid%20System/13.png" width="905">
-> 1st image for xs(extra samll), 2nd image for sm(small) screen size and 3rd image for md(medium) screen size
+> Fig(3) md(medium) 
+
+**Sample Code**
+
     <!--Row 1-->
     <Control:Div Attached:ResponsiveProperty.Class="row">
         <Grid Attached:ResponsiveProperty.Class="col-xs-3 col-sm-6" HeightRequest="50" BackgroundColor="#EEEEEE">
