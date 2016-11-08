@@ -1,4 +1,12 @@
-Xamstrap include easy to use master detail page.It has different behaviors according to screen size.You can set header to master page and detail page.Also control the visibility of master page using bindable `IsMasterVisible` property.Master Content and detail content is filled in `<Control:ResponsiveMasterDetailCheck.MasterContent></Control:ResponsiveMasterDetailCheck.MasterContent>` and `<Control:ResponsiveMasterDetailCheck.DetailContent></Control:ResponsiveMasterDetailCheck.DetailContent>` tag respectively.Check out below sample code to know how to use master detail.Here in the sample list of email is filled in detail content and based on the selected email master content will be filled.
+Xamstrap include easy to use master detail page. As show in [Quick Start](https://github.com/veloxcore/Xamstrap/wiki/Quick-Start#how-to-use-custom-controls) first of all add master-detail page. Master content and detail content is filled in `<Control:ResponsiveMasterDetailCheck.MasterContent></Control:ResponsiveMasterDetailCheck.MasterContent>` and `<Control:ResponsiveMasterDetailCheck.DetailContent></Control:ResponsiveMasterDetailCheck.DetailContent>` tag respectively. Check out below sample code to know how to use master detail, where list of email is filled in master content and based on the selected email detail content will be changed.
+
+## Properties
+
+|Name|Use|
+|:---|:--|
+|`IsMasterVisible`|Used to control the visibility of master. |
+
+**Sample Code**
 
     <Control:ResponsiveMasterDetail x:Name="masterDetail" BackgroundColor="White" Title="Primary" IsMasterVisible="{Binding IsMasterVisible, Mode=TwoWay}">
 
@@ -46,6 +54,7 @@ Xamstrap include easy to use master detail page.It has different behaviors accor
     </Control:ResponsiveMasterDetail>
 
 ## Sample Data
+
     public class MasterDetailData : INotifyPropertyChanged
     {
         #region Properties
@@ -110,15 +119,18 @@ Xamstrap include easy to use master detail page.It has different behaviors accor
     }  
 
 ## Output Screenshots
-### Master Page Portrait View
+### Extra Small(xs) screen size
 
-<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Master%20Detail/Master%20Portrait.png" width="300">
-### Master Page Landscape View
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Master%20Detail/MasterDetail(xs).jpg" width="600">
 
-<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Master%20Detail/Master%20LandScape.png" width="600">
-### Detail Page Portrait View
 
-<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Master%20Detail/Detail%20Portrait.png" width="300">
-### Detail Page Landscape View
+### Small(sm) screen size
 
-<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Master%20Detail/Detail%20Landscape.png" width="600">
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Master%20Detail/MasterDetail(sm).jpg" width="600">
+
+
+### For all other screen sizes
+<kbd>
+<img src="https://github.com/veloxcore/Xamstrap/blob/master/screenshots/Master%20Detail/MasterDetail(md).png" width="600">
+</kbd>
+
